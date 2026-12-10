@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind",
+  "description": "AI-powered document intelligence assistant using Retrieval-Augmented Generation (RAG) with source citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
